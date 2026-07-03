@@ -1,0 +1,1 @@
+DeepAgents is an open-source agent harness built by LangChain, designed for complex, multi-step tasks. It handles planning, context management, and multi-agent orchestration, and is available as an SDK and CLI. DeepAgents is useful for tasks such as research, coding, and multi-step workflows, and can be used to build autonomous agents for long-running tasks.
